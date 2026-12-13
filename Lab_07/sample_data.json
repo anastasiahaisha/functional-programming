@@ -1,0 +1,9 @@
+[
+  {"name": "  usb-c cable ", "category": " Accessories ", "price": "199.0", "rating": "4.5", "stock": "25"},
+  {"name": "wireless   MOUSE", "category": "Accessories", "price": 549.5, "rating": 4.7, "stock": 10},
+  {"name": "mechanical keyboard", "category": "Accessories", "price": 1899, "rating": 4.7, "stock": 3},
+  {"name": "gaming laptop", "category": "Computers", "price": 45999, "rating": 4.9, "stock": 2},
+  {"name": "old monitor", "category": "Displays", "price": 3200, "rating": 4.1, "stock": 0},
+  {"name": "4k monitor", "category": "Displays", "price": 12999, "rating": 4.6, "stock": 5},
+  {"name": "hdmi cable", "category": "Accessories", "price": 149, "rating": 4.5, "stock": 40}
+]
